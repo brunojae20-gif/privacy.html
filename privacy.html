@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — DRAFT BASKETBALL</title>
+  <meta name="description" content="Política de Privacidade oficial do aplicativo DRAFT BASKETBALL, desenvolvido por DRAKONI STUDIOS." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d0c;
+      --card: #131715;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    section {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    p { margin: 0 0 10px; font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+      font-size: 15px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: #fb923c; text-decoration: underline; }
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">DRAKONI STUDIOS</span>
+      <h1>Política de Privacidade — DRAFT BASKETBALL</h1>
+      <p class="meta">
+        Aplicativo: <strong>DRAFT BASKETBALL</strong><br />
+        Desenvolvedor: <strong>DRAKONI STUDIOS (Bruno e Isabella)</strong><br />
+        Última atualização: <strong>04/12/2026</strong>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Introdução</h2>
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>DRAFT BASKETBALL</strong>,
+        desenvolvido por <strong>DRAKONI STUDIOS</strong>,
+        coleta, utiliza, armazena, compartilha e protege os dados dos usuários. Ao utilizar o aplicativo,
+        você concorda com as práticas descritas neste documento.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dados coletados e finalidade</h2>
+      <p>O <strong>DRAFT BASKETBALL</strong> solicita apenas os dados estritamente necessários para o funcionamento do jogo:</p>
+      <ul>
+        <li>
+          <strong>Perfil local (uso sem conta Google):</strong> apelido de treinador, nome e cores/escudo do time,
+          avatar escolhido, saldo de moedas virtuais, itens cosméticos desbloqueados, conquistas, táticas,
+          competições em andamento e estatísticas de partidas. Esses dados são salvos localmente no próprio dispositivo
+          para preservar o progresso do jogador.
+        </li>
+        <li>
+          <strong>Login com Conta do Google (opcional):</strong> caso o usuário opte por entrar com sua Conta do Google,
+          utilizamos o <strong>Google Firebase Authentication</strong> para autenticar o acesso, recebendo identificador
+          único da conta (UID), nome de exibição e endereço de e-mail verificado.
+        </li>
+        <li>
+          <strong>Backup na nuvem (opcional):</strong> para usuários autenticados com o Google, o progresso do jogo
+          (nome do treinador, nome/identidade visual do time, saldo de moedas virtuais, conquistas, itens cosméticos
+          desbloqueados, status VIP/Passe, estatísticas e histórico de temporadas) é armazenado no
+          <strong>Google Cloud Firestore</strong> com a finalidade exclusiva de sincronizar e restaurar o progresso
+          entre dispositivos.
+        </li>
+        <li>
+          <strong>Pacotes de dados customizados (opcional):</strong> arquivos JSON de elencos importados voluntariamente
+          pelo próprio usuário são processados e armazenados localmente no dispositivo.
+        </li>
+        <li>
+          <strong>Preferências do aplicativo:</strong> idioma selecionado, configurações de áudio/música e estado de tutorial,
+          armazenados localmente no dispositivo.
+        </li>
+      </ul>
+      <p>
+        O aplicativo <strong>não</strong> coleta localização precisa (GPS), contatos, fotos/câmera, microfone, SMS ou
+        histórico de chamadas.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Compras no aplicativo e anúncios</h2>
+      <ul>
+        <li>
+          <strong>Compras opcionais (100% cosméticas):</strong> todos os itens pagos (uniformes, quadras, bolas, efeitos,
+          Passe de Temporada e VIP Sem Anúncios) são exclusivamente cosméticos ou voltados à remoção de anúncios, sem
+          vantagem competitiva paga. Quando habilitadas na Google Play, as transações são processadas diretamente pelo
+          <strong>Google Play Billing</strong>. A DRAKONI STUDIOS nunca tem acesso a dados de cartão de crédito ou bancários.
+        </li>
+        <li>
+          <strong>Anúncios:</strong> quando ativos para usuários não VIP, serviços de publicidade como o
+          <strong>Google AdMob</strong> podem utilizar identificadores de publicidade do dispositivo e informações técnicas
+          básicas para exibição e medição de anúncios, em conformidade com a Política de Privacidade do Google. Usuários
+          com o pacote <strong>VIP Sem Anúncios</strong> não recebem anúncios obrigatórios.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Compartilhamento de dados com terceiros</h2>
+      <p>
+        <strong>Não vendemos, alugamos nem comercializamos dados pessoais dos usuários.</strong> Os dados podem ser
+        processados apenas por provedores de infraestrutura estritamente necessários ao funcionamento dos recursos
+        opcionais do app:
+      </p>
+      <ul>
+        <li>
+          <strong>Google LLC — Firebase Authentication e Cloud Firestore:</strong> autenticação opcional com Google e
+          backup privado do progresso do jogador.
+        </li>
+        <li>
+          <strong>Google LLC — Google Play Services / Google Play Billing:</strong> autenticação nativa no Android e
+          processamento/validação de compras dentro do app, quando disponíveis.
+        </li>
+        <li>
+          <strong>Google LLC — Google AdMob (quando habilitado):</strong> entrega de anúncios opcionais/premiados e
+          banners para contas não VIP.
+        </li>
+      </ul>
+      <p>
+        Para mais informações sobre como o Google trata dados, consulte a
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Segurança e armazenamento dos dados</h2>
+      <p>
+        Toda comunicação entre o aplicativo e os serviços do Google/Firebase é criptografada em trânsito via protocolo
+        <strong>HTTPS/TLS</strong>. No banco de dados <strong>Cloud Firestore</strong>, regras de segurança restritivas
+        garantem que cada usuário autenticado tenha acesso apenas aos seus próprios dados privados de conta e backup.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Retenção e exclusão de dados e conta</h2>
+      <p>
+        Mantemos os dados apenas pelo tempo necessário para fornecer os recursos do jogo e manter o progresso salvo.
+        O usuário pode excluir seus dados a qualquer momento:
+      </p>
+      <ul>
+        <li>
+          <strong>Dados locais no aparelho:</strong> podem ser removidos diretamente dentro do aplicativo (na tela de
+          login, no ícone de exclusão do perfil salvo, ou em <strong>Ajustes</strong>), limpando os dados do app nas
+          configurações do Android ou desinstalando o aplicativo.
+        </li>
+        <li>
+          <strong>Conta Google e backup na nuvem (Firebase):</strong> para solicitar a exclusão definitiva da sua conta
+          vinculada e dos dados salvos no Cloud Firestore, entre em contato pelo e-mail indicado na seção
+          <strong>Contato</strong> ao final desta página, com o assunto
+          <code>Exclusão de Conta - DRAFT BASKETBALL</code>, informando o endereço de e-mail da conta Google utilizada no
+          jogo. Os dados serão excluídos permanentemente em até <strong>30 dias</strong> após a confirmação.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Privacidade de crianças e adolescentes</h2>
+      <p>
+        O <strong>DRAFT BASKETBALL</strong> não é direcionado especificamente a menores de 13 anos e não coleta
+        intencionalmente dados pessoais de crianças sem o consentimento dos pais ou responsáveis. Caso identifique que
+        uma criança forneceu dados pessoais sem autorização, entre em contato pelo canal informado na seção
+        <strong>Contato</strong> para remoção imediata.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Direitos do usuário (LGPD e GDPR)</h2>
+      <p>
+        Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD) e regulamentações aplicáveis,
+        você pode solicitar confirmação de tratamento, acesso, correção, revogação de consentimento ou exclusão dos
+        seus dados pessoais pelo canal informado na seção <strong>Contato</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Alterações nesta Política</h2>
+      <p>
+        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo ou
+        exigências legais. A data da última atualização estará sempre indicada no topo desta página.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Contato</h2>
+      <p>
+        Em caso de dúvidas, sugestões ou solicitações relacionadas à privacidade, entre em contato:<br />
+        <strong>DRAKONI STUDIOS — DRAFT BASKETBALL</strong><br />
+        E-mail: <a href="mailto:drakoni.studios@gmail.com">drakoni.studios@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 DRAKONI STUDIOS · DRAFT BASKETBALL
+    </footer>
+  </main>
+</body>
+</html>
